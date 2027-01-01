@@ -1,0 +1,5 @@
+import {
+  "lsh343999-arch/tablekit" @lib,
+}
+
+pkgtype(kind: "executable")
