@@ -1,0 +1,22 @@
+input sniffed as: tsv
+after cleaning and de-duplicating, sorted by score:
+| 姓名 | 分数 | 备注 |
+| --- | ---: | --- |
+| 小红 | 100 | 满分 |
+| 小明 | 90 | 稳定发挥 |
+| 阿强 | 85 | 继续努力 |
+
+the same table as JSON:
+[
+  {"姓名": "小红", "分数": 100, "备注": "满分"},
+  {"姓名": "小明", "分数": 90, "备注": "稳定发挥"},
+  {"姓名": "阿强", "分数": 85, "备注": "继续努力"}
+]
+
+column statistics:
+rows: 3 (plus header)
+columns: 3
+姓名: count=3 empty=0 distinct=3
+分数: count=3 empty=0 distinct=3 numeric=3 min=85 max=100 avg=91.6667 sum=275
+备注: count=3 empty=0 distinct=3
+validation issues: 0
