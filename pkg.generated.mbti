@@ -1,0 +1,104 @@
+// Generated file, DON'T EDIT IT
+package "lsh343999-arch/tablekit"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn add_row_numbers(Array[Array[String]], name? : String, header? : Bool) -> Array[Array[String]]
+
+pub fn all_column_stats(Array[Array[String]], header? : Bool) -> Array[ColumnStats]
+
+pub fn clean_table(Array[Array[String]]) -> Array[Array[String]]
+
+pub fn column_index(Array[Array[String]], String) -> Int32?
+
+pub fn column_stats(Array[Array[String]], Int32, header? : Bool) -> ColumnStats
+
+pub fn dedupe_rows(Array[Array[String]], header? : Bool) -> Array[Array[String]]
+
+pub fn detect_delimiter(String) -> Char
+
+pub fn drop_columns(Array[Array[String]], Array[Int32]) -> Array[Array[String]]
+
+pub fn drop_empty_columns(Array[Array[String]]) -> Array[Array[String]]
+
+pub fn drop_empty_rows(Array[Array[String]]) -> Array[Array[String]]
+
+pub fn escape_json(String) -> String
+
+pub fn filter_contains(Array[Array[String]], String, header? : Bool) -> Array[Array[String]]
+
+pub fn format_number(Double) -> String
+
+pub fn head_rows(Array[Array[String]], Int32, header? : Bool) -> Array[Array[String]]
+
+pub fn infer_cell_type(String) -> String
+
+pub fn lower_ascii(String) -> String
+
+pub fn pad_rows(Array[Array[String]]) -> Array[Array[String]]
+
+pub fn parse_any(String) -> Array[Array[String]]
+
+pub fn parse_csv(String) -> Array[Array[String]]
+
+pub fn parse_delimited(String, Char) -> Array[Array[String]]
+
+pub fn parse_json_table(String) -> Array[Array[String]]
+
+pub fn parse_markdown_table(String) -> Array[Array[String]]
+
+pub fn parse_number(String) -> Double?
+
+pub fn parse_tsv(String) -> Array[Array[String]]
+
+pub fn select_columns(Array[Array[String]], Array[Int32]) -> Array[Array[String]]
+
+pub fn sniff_format(String) -> String
+
+pub fn sort_by_column(Array[Array[String]], Int32, numeric? : Bool, descending? : Bool, header? : Bool) -> Array[Array[String]]
+
+pub fn stats_report(Array[Array[String]], header? : Bool) -> String
+
+pub fn table_width(Array[Array[String]]) -> Int32
+
+pub fn tail_rows(Array[Array[String]], Int32, header? : Bool) -> Array[Array[String]]
+
+pub fn to_csv(Array[Array[String]]) -> String
+
+pub fn to_delimited(Array[Array[String]], Char) -> String
+
+pub fn to_json(Array[Array[String]], header? : Bool, infer? : Bool) -> String
+
+pub fn to_markdown_table(Array[Array[String]], align_numeric? : Bool) -> String
+
+pub fn to_tsv(Array[Array[String]]) -> String
+
+pub fn transpose(Array[Array[String]]) -> Array[Array[String]]
+
+pub fn trim_cells(Array[Array[String]]) -> Array[Array[String]]
+
+pub fn validate_table(Array[Array[String]], header? : Bool) -> Array[String]
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) struct ColumnStats {
+  name : String
+  count : Int32
+  empty_count : Int32
+  numeric_count : Int32
+  distinct_count : Int32
+  has_numeric : Bool
+  min_value : Double
+  max_value : Double
+  sum : Double
+  average : Double
+}
+
+// Type aliases
+
+// Traits
